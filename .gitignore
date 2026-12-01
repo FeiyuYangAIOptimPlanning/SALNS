@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+results/generated/
+figures/figure1_full.*
+figures/figure1_full_plot_data.csv
